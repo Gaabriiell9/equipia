@@ -236,9 +236,6 @@ export default function Page() {
             <Button asChild size="lg">
               <Link href="/inscription">Créer mon espace gratuit</Link>
             </Button>
-            <Button asChild size="lg" variant="outline">
-              <a href={`mailto:${brand.contactEmail}?subject=Démonstration%20${encodeURIComponent(brand.name)}`}>Demander une démonstration</a>
-            </Button>
           </div>
         </div>
       </section>
